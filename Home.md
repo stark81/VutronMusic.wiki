@@ -1,1 +1,1 @@
-Welcome to the VutronMusic wiki!
+此wiki将会对逐字歌词、linux插件以及流媒体相关的问题进行简单的说明。
