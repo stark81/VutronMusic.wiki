@@ -5,6 +5,11 @@
 3. 该插件可以正确显示本软件里的流媒体封面、本地歌曲封面等，实现统一的用户体验。
 
 ### **kde插件：**
+
+提供一个别的小伙伴写的kde插件[vutronmusic-lyrics](https://github.com/cmachsocket/org.kde.plasma.vutronmusic-lyrics)
+
+=============================================================
+
 由于我这里没有使用kde的桌面环境，所以没有写相关的插件。但本程序提供了两个方式来获取当前的歌词信息；
 1. 在mpris的元数据里，提供了两个字段分别为xesam:asText和xesam:lyricOffset。
    > 其中xesam:asText是歌词信息，内容格式常见的诸行歌词格式：`[00:00.000]烟火里的尘埃\n[00:01.200]作词：林夕\n`；目前疑似使用此种方式来获取歌词的插件为：[lyrica](https://github.com/chiyuki0325/lyrica)
