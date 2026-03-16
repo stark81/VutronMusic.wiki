@@ -1,5 +1,5 @@
 ### **gnome插件：**
-1. 对于使用gnome桌面环境的用户，可使用[media-controls](https://github.com/stark81/media-controls)来实现歌词显示。该插件开箱即用，无需进行额外设置即可正确识别本软件。
+1. 对于使用gnome桌面环境的用户，可使用[media-controls](https://github.com/stark81/media-controls)或者[dynamic-music-pill](https://extensions.gnome.org/extension/9334/dynamic-music-pill/ ) 来实现歌词显示。这两个插件开箱即用，无需进行额外设置即可正确识别本软件。
 2. 该插件启动了一个dbus服务，实现了微秒级别的极低延迟的歌词接收和展示功能。对于过长的歌词，则实行滚动展示。
    <img width="560" alt="image" src="https://github.com/user-attachments/assets/703e21b9-0580-4b56-822e-41ac8b0e3365" />
 3. 该插件可以正确显示本软件里的流媒体封面、本地歌曲封面等，实现统一的用户体验。
